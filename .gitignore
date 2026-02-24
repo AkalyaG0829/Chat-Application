@@ -1,0 +1,27 @@
+# Java
+*.class
+*.jar
+*.log
+target/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+out/
+
+# IntelliJ
+.gradle/
+
+# Others
+*.keystore
+*.jks
+
+# Received files
+received_*
