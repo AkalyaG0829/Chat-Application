@@ -7,7 +7,6 @@ What this repo contains
 - `ChatClient.java` — Console client with broadcast, private messages, and chunked file send/receive.
 - `ChatClientGui.java` — Optional Swing GUI client.
 - `ChatFileBot.java` — Small utility to send/receive files for testing.
-- `testfile.txt` — Example file used in demos.
 - `.gitignore`, `LICENSE`, `README.md` — repository metadata.
 
 Key features
